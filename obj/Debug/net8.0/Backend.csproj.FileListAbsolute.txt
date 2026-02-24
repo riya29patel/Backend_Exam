@@ -1,0 +1,296 @@
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.csproj.AssemblyReference.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.AssemblyInfoInputs.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.AssemblyInfo.cs
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.csproj.CoreCompileInputs.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\appsettings.Development.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\appsettings.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.staticwebassets.endpoints.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.exe
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.deps.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.runtimeconfig.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Backend.pdb
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Azure.Core.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Azure.Identity.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Humanizer.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.ClientModel.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.CodeDom.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\scopedcss\bundle\Backend.styles.css
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\staticwebassets.build.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\staticwebassets.development.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.csproj.Up2Date
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\refint\Backend.dll
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.pdb
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\Backend.genruntimeconfig.cache
+D:\Darshan University\Sem - 6\ASP .NET\Backend\BackendASPNet\Backend\obj\Debug\net8.0\ref\Backend.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\appsettings.json
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.staticwebassets.endpoints.json
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.exe
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.deps.json
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.runtimeconfig.json
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Backend.pdb
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Riya\Downloads\Backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.csproj.AssemblyReference.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.AssemblyInfoInputs.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.AssemblyInfo.cs
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.csproj.CoreCompileInputs.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\scopedcss\bundle\Backend.styles.css
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.csproj.Up2Date
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.dll
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\refint\Backend.dll
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.pdb
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\Backend.genruntimeconfig.cache
+C:\Users\Riya\Downloads\Backend\obj\Debug\net8.0\ref\Backend.dll
